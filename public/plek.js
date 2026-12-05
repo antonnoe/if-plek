@@ -157,7 +157,7 @@
       '.ifz .ifz-dicht:hover{background:#fff7f7;}',
       '.ifz .ifz-dicht:focus-visible,.ifz .ifz-tabs button:focus-visible{outline:3px solid var(--z-p);outline-offset:2px;}',
       '.ifz .ifz-tabs{flex:none;display:flex;margin:0 16px;border:1.5px solid var(--z-p);border-radius:8px;overflow:hidden;}',
-      '.ifz .ifz-tabs button{flex:1;min-height:44px;border:0;background:#fff;color:var(--z-p);font-family:Poppins,Arial,sans-serif;font-weight:500;font-size:.9375rem;padding:6px 0;cursor:pointer;text-transform:none;letter-spacing:0;}',
+      '.ifz .ifz-tabs button{flex:1;min-height:44px;border:0;background:#fff;color:var(--z-p);font-family:Poppins,Arial,sans-serif;font-weight:500;font-size:.8125rem;padding:6px 2px;min-width:0;cursor:pointer;text-transform:none;letter-spacing:0;}',
       '.ifz .ifz-tabs button+button{border-left:1.5px solid var(--z-p);}',
       '.ifz .ifz-tabs button[aria-selected="true"]{background:var(--z-p);color:#fff;}',
       '.ifz .ifz-body{flex:1 1 auto;min-height:0;overflow-y:auto;overflow-x:hidden;padding:10px 16px 6px;}',
@@ -242,6 +242,7 @@
     /* ---- Opbouw ---- */
     var huis = '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#800000" stroke-width="2" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 11 12 3l9 8"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg>';
     var actief = hier ? hier.deel : 0, tabs = '', panelen = '';
+    if (!hier && nu === GIDSPAD) { for (var g = 0; g < DELEN.length; g++) if (DELEN[g].fasen) { actief = g; break; } }
     for (var t = 0; t < DELEN.length; t++) {
       tabs += '<button type="button" role="tab" id="ifz-tab-' + esc(DELEN[t].id) + '" aria-controls="ifz-tp-' + esc(DELEN[t].id) + '" aria-selected="' + (t === actief ? 'true' : 'false') + '" tabindex="' + (t === actief ? '0' : '-1') + '">' + esc(DELEN[t].naam) + '</button>';
       panelen += deelHtml(t, t, t === actief);

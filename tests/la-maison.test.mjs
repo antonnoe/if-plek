@@ -12,7 +12,7 @@ test('la-maison.json is geldig en compleet', () => {
   const delen = JSON.parse(lees('public/la-maison.json'));
   assert.ok(Array.isArray(delen));
   const ids = delen.map((d) => d.id);
-  for (const id of ['kopen', 'kosten', 'verkopen', 'wonen']) assert.ok(ids.includes(id), id);
+  for (const id of ['vooraf', 'kopen', 'kosten', 'verkopen', 'wonen']) assert.ok(ids.includes(id), id);
   const kopen = delen.find((d) => d.id === 'kopen');
   assert.equal(kopen.fasen.length, 7);
   for (const f of kopen.fasen) {
@@ -66,4 +66,11 @@ test('vercel.json heeft CORS voor /la-maison.json', () => {
   assert.ok(h);
   assert.equal(h.headers.find((k) => k.key === 'Access-Control-Allow-Origin').value, '*');
   assert.match(h.headers.find((k) => k.key === 'Cache-Control').value, /max-age=60/);
+});
+
+test('vooraf: vier vragen a tot en met d, eerste deel', () => {
+  const delen = JSON.parse(lees('public/la-maison.json'));
+  assert.equal(delen[0].id, 'vooraf');
+  const letters = new Set(delen[0].artikelen.map((a) => a.titel.slice(0, 2)));
+  for (const l of ['a.', 'b.', 'c.', 'd.']) assert.ok(letters.has(l), l);
 });

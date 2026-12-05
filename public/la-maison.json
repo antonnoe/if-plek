@@ -1,5 +1,55 @@
 [
   {
+    "id": "vooraf",
+    "naam": "Vooraf",
+    "artikelen": [
+      {
+        "titel": "a. Waarom Frankrijk? Duotest emigreren ja of nee",
+        "later": true
+      },
+      {
+        "titel": "a. Financieel Kompas, Nederland naast Frankrijk",
+        "pad": "/financieel-kompas/"
+      },
+      {
+        "titel": "a. Taxe d’habitation tweede woning",
+        "pad": "/taxe-dhabitation-tweede-woning/"
+      },
+      {
+        "titel": "b. Hoe wilt u leven? Duotest uw profiel",
+        "later": true
+      },
+      {
+        "titel": "b. De Franse integratiegids",
+        "pad": "/de-franse-integratiegids/"
+      },
+      {
+        "titel": "b. Déserts médicaux, een huisarts vinden",
+        "pad": "/deserts-medicaux-een-huisarts-vinden/"
+      },
+      {
+        "titel": "c. Waar wilt u wonen? Past de locatie?",
+        "pad": "/past-de-locatie/"
+      },
+      {
+        "titel": "c. Gemeentecijfers: klimaat, zorg en internet",
+        "later": true
+      },
+      {
+        "titel": "d. Hoe wilt u wonen? Woningzoeker",
+        "later": true
+      },
+      {
+        "titel": "d. Bouwgrond: wat mag er?",
+        "pad": "/locatie-en-omgevingsanalyse/"
+      },
+      {
+        "titel": "d. Huizen van leden te koop",
+        "pad": "/huizen-van-leden-te-koop/"
+      }
+    ]
+  },
+  {
     "id": "kopen",
     "naam": "Kopen",
     "fasen": [

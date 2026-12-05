@@ -3,7 +3,7 @@
 Repo: if-plek (vaste bron van het zwevende element La Maison voor Infofrankrijk en de tools)
 
 ## Wat dit is
-Het script `plek.js` dat op Infofrankrijk en in de tools het zwevende element La Maison toont (tabs Kopen, Kosten, Verkopen), de bijbehorende indeling in JSON, de plaatsingsbestanden voor WordPress en een kleine vastgoed-API voor Infopoche (README.md).
+Het script `plek.js` dat op Infofrankrijk en in de tools het zwevende element La Maison toont (tabs Vooraf, Kopen, Kosten, Verkopen, Wonen), de bijbehorende indeling in JSON, de plaatsingsbestanden voor WordPress en een kleine vastgoed-API voor Infopoche (README.md).
 
 ## Live adres
 https://if-plek.vercel.app (README.md). Het script staat op https://if-plek.vercel.app/plek.js en de indeling op /la-maison.json.
