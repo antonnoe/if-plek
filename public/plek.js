@@ -157,7 +157,7 @@
       '.ifz .ifz-dicht:hover{background:#fff7f7;}',
       '.ifz .ifz-dicht:focus-visible,.ifz .ifz-tabs button:focus-visible{outline:3px solid var(--z-p);outline-offset:2px;}',
       '.ifz .ifz-tabs{flex:none;display:flex;margin:0 16px;border:1.5px solid var(--z-p);border-radius:8px;overflow:hidden;}',
-      '.ifz .ifz-tabs button{flex:1;min-height:44px;border:0;background:#fff;color:var(--z-p);font-family:Poppins,Arial,sans-serif;font-weight:500;font-size:.8125rem;padding:6px 2px;min-width:0;cursor:pointer;text-transform:none;letter-spacing:0;}',
+      '.ifz .ifz-tabs button{flex:1 1 auto;min-height:44px;border:0;background:#fff;color:var(--z-p);font-family:Poppins,Arial,sans-serif;font-weight:500;font-size:.8125rem;padding:6px 4px;min-width:0;white-space:nowrap;cursor:pointer;text-transform:none;letter-spacing:0;}',
       '.ifz .ifz-tabs button+button{border-left:1.5px solid var(--z-p);}',
       '.ifz .ifz-tabs button[aria-selected="true"]{background:var(--z-p);color:#fff;}',
       '.ifz .ifz-body{flex:1 1 auto;min-height:0;overflow-y:auto;overflow-x:hidden;padding:10px 16px 6px;}',
